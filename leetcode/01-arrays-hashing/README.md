@@ -20,3 +20,4 @@ LeetCode C có sẵn `uthash`; trên thiết bị thường dùng bảng tĩnh k
 
 Kết quả: Not started / Solved / Solved có gợi ý / Verified (làm lại sau ≥ 7 ngày, không gợi ý, trong timebox) / Chưa xong.
 Solution lưu cùng folder: `NNNN-slug.c` hoặc `.cpp` (ví dụ `0001-two-sum.c`).
+Test: `tests/NNNN-slug_test.c`; chạy `make check` (ASan + UBSan) hoặc `make check P=0001-two-sum`.
